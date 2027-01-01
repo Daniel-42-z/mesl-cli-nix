@@ -1,15 +1,15 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.7",
   "sources": {
     "x86_64-linux": {
-      "url": "https://dl-zone1.rlose.com/download/mesl-linux-amd64.tar.gz?v=2.0.4",
-      "hash": "sha256-Ogk5AC/+pXOWzWl/nf3uLtwdxQvU/F6+CZFw3+jHYmM=",
-      "size": 19474291
+      "url": "https://dl-zone1.rlose.com/download/mesl-linux-amd64.tar.gz?v=2.0.7",
+      "hash": "sha256-STa0nMb8yZNPPrZoFYfDmzwiX4RUeGmBbqk336kBzIU=",
+      "size": 19533839
     },
     "aarch64-linux": {
-      "url": "https://dl-zone1.rlose.com/download/mesl-linux-arm64.tar.gz?v=2.0.4",
-      "hash": "sha256-vwl0eIOq8O5EPMgD2R4BnNZxn4uMnHtHQ1C3Wt+n36I=",
-      "size": 18025854
+      "url": "https://dl-zone1.rlose.com/download/mesl-linux-arm64.tar.gz?v=2.0.7",
+      "hash": "sha256-TJJ8ZrzqZVzCM7ROgWqYkyz3QGhO0vIjvBitAfGrG5Q=",
+      "size": 18079270
     }
   }
 }
